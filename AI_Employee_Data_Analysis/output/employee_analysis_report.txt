@@ -1,0 +1,42 @@
+
+EMPLOYEE DATA ANALYSIS REPORT
+
+Total Employees: 20
+Average Age: 32.80
+Average Salary: $80,850.00
+Average Experience: 8.30 years
+
+Attrition Rate: 25.00%
+
+Highest Salary Department:
+IT
+
+Lowest Salary Department:
+HR
+
+Highest Attrition Department:
+HR
+
+Department Summary:
+            Employee_Count  Average_Salary  Average_Experience  Average_Performance
+Department                                                                         
+Finance                  5         79800.0                 7.8                  3.8
+HR                       5         72000.0                 8.2                  3.8
+IT                       5         89600.0                 7.8                  4.2
+Marketing                5         82000.0                 9.4                  4.0
+
+Department Attrition:
+            Employees  Employees_Left  Attrition_Rate
+Department                                           
+Finance             5               1            20.0
+HR                  5               2            40.0
+IT                  5               1            20.0
+Marketing           5               1            20.0
+
+Correlation:
+                    Age  ExperienceYears  Salary  PerformanceRating  TrainingHours
+Age                1.00             1.00    0.91               0.84           0.97
+ExperienceYears    1.00             1.00    0.92               0.83           0.97
+Salary             0.91             0.92    1.00               0.88           0.92
+PerformanceRating  0.84             0.83    0.88               1.00           0.88
+TrainingHours      0.97             0.97    0.92               0.88           1.00

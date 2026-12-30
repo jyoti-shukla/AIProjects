@@ -1,0 +1,29 @@
+
+AI PROJECT STATUS REPORT - INPUT
+
+Project Name: CRM Implementation
+Project Manager: John Smith
+Reporting Date: 2026-12-26
+
+Overall Project Status: Amber
+Project Completion: 65.0%
+
+Next Milestone: User Acceptance Testing
+Milestone Due Date: 2026-12-20
+Milestone Status: In Progress
+
+Milestone Alert: OVERDUE
+
+Project Risks:
+Vendor resource availability may delay testing
+
+Project Issues:
+Integration testing has failed for two modules
+
+Management Decisions Required:
+Approve additional vendor support
+
+IMPORTANT:
+The official project status is provided by the project manager.
+Use the information above to analyze project health.
+Do not invent missing information.

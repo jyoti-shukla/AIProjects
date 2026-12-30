@@ -1,0 +1,2 @@
+project_name,project_manager,reporting_date,overall_status,percent_complete,next_milestone,milestone_due_date,milestone_status,risks,issues,decisions_needed
+CRM Implementation,John Smith,26-12-2026,Amber,65,User Acceptance Testing,20-12-2026,In Progress,Vendor resource availability may delay testing,Integration testing has failed for two modules,Approve additional vendor support

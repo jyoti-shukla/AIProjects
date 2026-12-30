@@ -1,0 +1,7 @@
+Category,Question,Keywords,Answer
+Laptop,My laptop is running slowly,"slow laptop,performance,freezing","Restart your laptop. Check available storage and close unnecessary applications. If the issue continues, contact IT Support."
+Network,I cannot connect to WiFi,"wifi,network,internet,connection","Check that WiFi is enabled. Restart your router if authorized and reconnect to the correct network. If the issue continues, contact IT Support."
+Email,Outlook is not sending emails,"outlook,email,sending,outbox","Check your internet connection and Outbox. Restart Outlook. If the issue continues, contact IT Support."
+Printer,My printer is not printing,"printer,printing,paper,print","Check printer power, paper, ink or toner, and connection. Confirm that the correct printer is selected."
+VPN,VPN is not connecting,"vpn,remote access,connection",Check your internet connection and confirm that you are using the approved VPN client and configuration. Contact IT Support if the issue continues.
+Password,I forgot my password,"password,reset,login,forgot",Use your organization's approved password reset portal. Never share your password or verification code with anyone.

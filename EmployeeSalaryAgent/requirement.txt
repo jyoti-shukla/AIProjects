@@ -1,0 +1,16 @@
+create an AI agent,
+
+Using visual studio code IDE and code Python
+It will read an Employee salary excel sheet from the provided folder
+List the employee's name whose salary is more that Rs 20,000
+
+
+Employee-Salary-Report/
+│
+├── employee_salary_report.py
+├── README.md
+├── requirements.txt
+│
+└── data/
+    ├── employees.xlsx
+    └── employee_salary_report.csv
